@@ -1,5 +1,5 @@
 {
-    "latest_installer": "3.3",
+    "latest_installer": "3.4",
     "hash_algorithm": "blake3",
     "mods": [
         {
@@ -1746,8 +1746,8 @@
         },
         {
             "path": "WoA_Framework.wotmod",
-            "size": 524561,
-            "hash": "7ee9e381ae9a38d48d740fca06c24aed50b3501a48512fc656529a8cfe0fb86b",
+            "size": 535419,
+            "hash": "a1dad132bd0bf183e6d03d17e8f6ff4e4b74ed3586560000aa3b2defea9bc58f",
             "nation": "",
             "tier": "",
             "class": "",
