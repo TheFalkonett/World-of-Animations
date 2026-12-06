@@ -120,6 +120,19 @@
             }
         },
         {
+            "path": "American/8/TD/WoA_A68_T28_Prototype.wotmod",
+            "size": 1465263,
+            "hash": "4b5ba681525e18977c22a9440887028b74db8a536611e0663a7befb467ae7a23",
+            "nation": "American",
+            "tier": "8",
+            "class": "TD",
+            "name": {
+                "en_US": "T28 Prototype",
+                "de_DE": "T28 Prototype",
+                "ru_RU": "T28 Prototype"
+            }
+        },
+        {
             "path": "British/10/HT/WoA_GB159_FV4602_Victorious.wotmod",
             "size": 5169902,
             "hash": "d4510f4f7af3cc87a6e7e19c565ce3f701f115b58b5f66cefe00958256c54073",
