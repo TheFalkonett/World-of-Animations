@@ -575,6 +575,19 @@
             }
         },
         {
+            "path": "French/7/LT/WoA_F107_Hotchkiss_EBR.wotmod",
+            "size": 1380952,
+            "hash": "3d3cba372e0a3d15fdcff8940d983459a3d10f579a3c6a8ed5787948a14f294e",
+            "nation": "French",
+            "tier": "7",
+            "class": "LT",
+            "name": {
+                "en_US": "Hotchkiss EBR",
+                "de_DE": "Hotchkiss EBR",
+                "ru_RU": "Hotchkiss EBR"
+            }
+        },
+        {
             "path": "French/7/TD/WoA_F35_AMX_AC_Mle1946.wotmod",
             "size": 1382766,
             "hash": "26f5dc920d2a958b68a3df7771a62c15e527c6e23f8ab9b9ccbc97b7291ac9a9",
