@@ -497,6 +497,19 @@
             }
         },
         {
+            "path": "Czech/6/MT/WoA_Cz08_T_25.wotmod",
+            "size": 1523595,
+            "hash": "7e4a253f895e053b56570448a477f05e4185c2db594f20ba9d4b60dee36dc9a0",
+            "nation": "Czech",
+            "tier": "6",
+            "class": "MT",
+            "name": {
+                "en_US": "Škoda T 25",
+                "de_DE": "Škoda T 25",
+                "ru_RU": "Škoda T 25"
+            }
+        },
+        {
             "path": "Czech/7/MT/WoA_Cz05_T34_100.wotmod",
             "size": 2217556,
             "hash": "5829b00b824a3074ad557a94cbb19b9dca4c0ada95751ab93a38e9e8d1be4680",
