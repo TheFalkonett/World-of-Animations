@@ -575,6 +575,19 @@
             }
         },
         {
+            "path": "French/7/HT/WoA_F07_AMX_M4_1945.wotmod",
+            "size": 1184426,
+            "hash": "5469798233e2b5139486b532ce199d382a6d0d22f4255212a93bd8415a1efab7",
+            "nation": "French",
+            "tier": "7",
+            "class": "HT",
+            "name": {
+                "en_US": "AMX M4 mle. 45",
+                "de_DE": "AMX M4 mle. 45",
+                "ru_RU": "AMX M4 mle. 45"
+            }
+        },
+        {
             "path": "French/7/LT/WoA_F107_Hotchkiss_EBR.wotmod",
             "size": 1380952,
             "hash": "3d3cba372e0a3d15fdcff8940d983459a3d10f579a3c6a8ed5787948a14f294e",
