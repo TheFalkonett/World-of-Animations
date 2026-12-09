@@ -354,6 +354,19 @@
             }
         },
         {
+            "path": "British/9/HT/WoA_GB12_Conqueror.wotmod",
+            "size": 1973725,
+            "hash": "51ac7a4d0f5d9f59b77e9f501718c50096f6198d3bcb98a5d8f17eccec08c28b",
+            "nation": "British",
+            "tier": "9",
+            "class": "HT",
+            "name": {
+                "en_US": "Conqueror",
+                "de_DE": "Conqueror",
+                "ru_RU": "Conqueror"
+            }
+        },
+        {
             "path": "British/9/MT/WoA_GB123_GSOR_1006_v7.wotmod",
             "size": 3023391,
             "hash": "bd4c7e961bb833f9d2c59256630bd0537b123f6e79a66acb1c25fbe22a6c263e",
