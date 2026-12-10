@@ -133,6 +133,19 @@
             }
         },
         {
+            "path": "American/9/LT/WoA_A100_T49.wotmod",
+            "size": 758481,
+            "hash": "4ba96102ec5ac3d7641d910b0b467e28d3b014a920648b3370e665a4bd243008",
+            "nation": "American",
+            "tier": "9",
+            "class": "LT",
+            "name": {
+                "en_US": "T49",
+                "de_DE": "T49",
+                "ru_RU": "T49"
+            }
+        },
+        {
             "path": "British/10/HT/WoA_GB159_FV4602_Victorious.wotmod",
             "size": 5169902,
             "hash": "d4510f4f7af3cc87a6e7e19c565ce3f701f115b58b5f66cefe00958256c54073",
