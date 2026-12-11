@@ -497,6 +497,19 @@
             }
         },
         {
+            "path": "Chinese/9/MT/WoA_Ch66_121_2_Ziqiang.wotmod",
+            "size": 3034885,
+            "hash": "4940f7b6548315512f70c776e61419e5bbb9de99e7fd00ad03ad38f3a2dcfa56",
+            "nation": "Chinese",
+            "tier": "9",
+            "class": "MT",
+            "name": {
+                "en_US": "Ziqiang",
+                "de_DE": "Ziqiang",
+                "ru_RU": "Ziqiang"
+            }
+        },
+        {
             "path": "Czech/11/HT/WoA_Cz46_Vz_63P.wotmod",
             "size": 4804550,
             "hash": "9e1b278b74755c5086af3b8dbf63a6f3fc2b145244a411b9fcd4b2830a3c75f7",
