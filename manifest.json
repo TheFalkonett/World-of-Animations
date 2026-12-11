@@ -809,6 +809,19 @@
             }
         },
         {
+            "path": "German/4/LT/WoA_G25_PzII_Luchs.wotmod",
+            "size": 1248023,
+            "hash": "25899d456d06d876d9bebdc693330b82bcf745c8fefb1ea0ad8ba6006ffa3ac9",
+            "nation": "German",
+            "tier": "4",
+            "class": "LT",
+            "name": {
+                "en_US": "Pz.Kpfw. II Luchs",
+                "de_DE": "Pz.Kpfw. II Luchs",
+                "ru_RU": "Pz.Kpfw. II Luchs"
+            }
+        },
+        {
             "path": "German/5/TD/WoA_G104_Stug_IV.wotmod",
             "size": 1870454,
             "hash": "3798e288f14805487869372ea86c4730d77e45977bdf8a3fa85b2c5c4803cb67",
