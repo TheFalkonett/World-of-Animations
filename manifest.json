@@ -588,6 +588,19 @@
             }
         },
         {
+            "path": "Czech/8/TD/WoA_Cz20_ShPTK_TVP_100_mm.wotmod",
+            "size": 2499966,
+            "hash": "23b2cce2c4ab7bbd78950c9ef212856f985e6e8940d92ee3fa1bb8c8de51a227",
+            "nation": "Czech",
+            "tier": "8",
+            "class": "TD",
+            "name": {
+                "en_US": "ShPTK-TVP 100",
+                "de_DE": "ShPTK-TVP 100",
+                "ru_RU": "ShPTK-TVP 100"
+            }
+        },
+        {
             "path": "French/10/SPG/WoA_F38_Bat_Chatillon155_58.wotmod",
             "size": 1802935,
             "hash": "5a46c35ce4533b0266c620662ae06ca6d5ee3d165830cac4591e3eb82e33c4b3",
