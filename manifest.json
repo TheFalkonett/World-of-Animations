@@ -523,6 +523,19 @@
             }
         },
         {
+            "path": "Czech/10/LT/WoA_Cz34_Vz_71_Tesak.wotmod",
+            "size": 5931793,
+            "hash": "65f72fd14378eac6402631b182b6d0fc15dce2436073f628065c3f27716eee9c",
+            "nation": "Czech",
+            "tier": "10",
+            "class": "LT",
+            "name": {
+                "en_US": "Vz. 71 Tesák",
+                "de_DE": "Vz. 71 Tesák",
+                "ru_RU": "Vz. 71 Tesák"
+            }
+        },
+        {
             "path": "Czech/11/HT/WoA_Cz46_Vz_63P.wotmod",
             "size": 3556848,
             "hash": "0fc8d6b2a89a782d01e734baa551df3937e59dd58675304b9396484f54298c89",
