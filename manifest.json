@@ -55,6 +55,19 @@
             }
         },
         {
+            "path": "American/11/MT/WoA_A191_Ares_90_C.wotmod",
+            "size": 5560964,
+            "hash": "a35381d3d335f50dcc6e83902835f4bbf9575980a99f2db2e170a64e63de9e99",
+            "nation": "American",
+            "tier": "11",
+            "class": "MT",
+            "name": {
+                "en_US": "Ares 90 C",
+                "de_DE": "Ares 90 C",
+                "ru_RU": "Ares 90 C"
+            }
+        },
+        {
             "path": "American/11/TD/WoA_A195_Gorilla.wotmod",
             "size": 2177205,
             "hash": "a250ba184cf35f239a4f0b9747c1b44eb628156a5c228e2c86c2ae7a2d339fc9",
