@@ -901,8 +901,8 @@
         },
         {
             "path": "German/6/TD/WoA_G40_Nashorn.wotmod",
-            "size": 1749343,
-            "hash": "52230a752de3f3412678b43a22e45b41702f7b33d8e59d5550c0e56794342d49",
+            "size": 1748803,
+            "hash": "10a782428c71a855bce9e42a9a06aeb8d6b61bdf3c2ba571832ac129f21c5443",
             "nation": "German",
             "tier": "6",
             "class": "TD",
@@ -953,8 +953,8 @@
         },
         {
             "path": "German/7/TD/WoA_G48_E-25.wotmod",
-            "size": 1455935,
-            "hash": "a36d335a0751f8f7e1d6f9d6a3219a587b075f9c6ab6f5237dfadf2b74c94d98",
+            "size": 1067466,
+            "hash": "9722f819f9851ecdd11f974801c97f353150807650ae6effc956db4c2c3c587e",
             "nation": "German",
             "tier": "7",
             "class": "TD",
@@ -1135,8 +1135,8 @@
         },
         {
             "path": "Japan/8/HT/WoA_J39_Type_57.wotmod",
-            "size": 2673556,
-            "hash": "6f956d59433f98f3cf276a721ebd9ed59d74b5f687852365467808bad00dab85",
+            "size": 1946944,
+            "hash": "ee61d89586a8f4edaf18d1a33482b8069ede7ebc83fee456f876c574aa3d79b4",
             "nation": "Japan",
             "tier": "8",
             "class": "HT",
