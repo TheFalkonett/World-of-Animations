@@ -120,6 +120,19 @@
             }
         },
         {
+            "path": "American/8/MT/WoA_A90_T69.wotmod",
+            "size": 3706160,
+            "hash": "9164c312f55438cb58f003fbd7ec18981bde25468bac4599b5e0b544cb7ae3d4",
+            "nation": "American",
+            "tier": "8",
+            "class": "MT",
+            "name": {
+                "en_US": "T69",
+                "de_DE": "T69",
+                "ru_RU": "T69"
+            }
+        },
+        {
             "path": "American/8/SPG/WoA_A37_M40M43.wotmod",
             "size": 1519421,
             "hash": "bb4c5e7763f0cc8a3677f0d492b3a394016efc09f01db18de6882654f97035fa",
