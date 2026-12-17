@@ -1889,8 +1889,8 @@
         },
         {
             "path": "WoA_Framework.wotmod",
-            "size": 772462,
-            "hash": "a752bfab255076a5efb74d1d8b5dc989588b48a6cd3073b81add915713ba81d0",
+            "size": 861594,
+            "hash": "4fedc05f56ecb3467746841704417b3e8e0214c7d09ce943b12ebd2dcaf31a78",
             "nation": "",
             "tier": "",
             "class": "",
@@ -1902,8 +1902,8 @@
         },
         {
             "path": "WoA_SharedTextures.wotmod",
-            "size": 1902987,
-            "hash": "2a0d700f2790b4e68171e791730d24ff4f2d487eb988a12eeee187fa44f483aa",
+            "size": 1963314,
+            "hash": "f388907b883c9c720a2013bc8ea3c9a7ff9f12911f929e56af890f9148e875de",
             "nation": "",
             "tier": "",
             "class": "",
